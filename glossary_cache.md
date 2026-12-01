@@ -1,6 +1,6 @@
 ## POIZON Glossary (Cached)
 
-Last updated: 2026-11-30 11:25
+Last updated: 2026-12-01 19:02
 
 Sources: POIZON - User Facing (Legacy)'s Glossary (4431 terms), POIZON - Internal Facing's Glossary (295 terms), POIZON 商品词库 (31 terms)
 
