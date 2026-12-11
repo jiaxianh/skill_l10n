@@ -1,15 +1,15 @@
 ## POIZON Glossary (Cached)
 
-Last updated: 2026-12-10 16:43
+Last updated: 2026-12-11 17:56
 
-Sources: POIZON - User Facing (Legacy)'s Glossary (4431 terms), POIZON - Internal Facing's Glossary (295 terms), POIZON 商品词库 (31 terms)
+Sources: POIZON - User Facing (Legacy)'s Glossary (4433 terms), POIZON - Internal Facing's Glossary (295 terms), POIZON 商品词库 (31 terms)
 
-Total unique terms: 4450
+Total unique terms: 4452
 
 | Chinese | English | Japanese | Description |
 |---------|---------|----------|-------------|
 | "氧化、生锈 （金属件生锈，硅橡胶件发黄变硬粘连等情况）" | "Oxidation, rusting (rust on metal parts; yellowing, hardening, or sticking in silicone rubber parts)" | 「酸化、錆び （金属部品の錆び、シリコンゴム部品の黄ばみ、硬化、粘着など）」 | 质检项描述，需根据品类、场景等具体判断。 |
-| "色斑/色点,凹凸点或杂点" | "Color spots/color dots, raised or indented marks/specks" | 「色ムラ、色点、表面凹凸、異物」 | 质检项描述，需根据品类、场景等具体判断。 |
+| "色斑/色点,凹凸点或杂点" | "Color spots/color dots, raised or indented marks/specks" | 「色ムラ、色点、凹み、異物」 | 质检项描述，需根据品类、场景等具体判断。 |
 | "花纸，喷漆、彩绘，喷砂，丝印等瑕疵 （表面处理，表面图案类）" | "Defects of decal, spray-painting, color painting, sandblasting, silkscreen printing, etc. (surface pattern and finish)" | 「転写シール・塗装・彩色・サンドブラスト・シルク印刷などの不良（表面処理・表面模様類）」 | 质检项描述，需根据品类、场景等具体判断。 |
 | 0元保证金，10秒入驻 | Start selling in 10 seconds | 保証金0円！10秒で出店 | POIZON APP未入驻开屏页内容标语 |
 | 0元抽优惠券 | FREE DRAW | 無料抽選クーポン | 优惠券标签名称。当前为全大写表示。 |
@@ -365,7 +365,7 @@ Total unique terms: 4450
 | 云鉴直发 | Direct Shipping (online authentication) | オンライン鑑定商品直送 | 商家库存出价->用户下单->商家仓接单-拍照上传->Poizon线上鉴定通过->商家仓打包->物流揽收 清关->用户 |
 | 五金 | Hardware | 金属パーツ | 五金件 |
 | 五金/工具 | Hardware & Tools | 金属パーツ・工具 | 一级类目 |
-| 五金凹坑 | Hardware dents | 金属部品のくぼみ | 质检项描述，需根据品类、场景等具体判断。 |
+| 五金凹坑 | Hardware dents | 金属部品の凹み | 质检项描述，需根据品类、场景等具体判断。 |
 | 五金划痕 | Hardware scratches | 金属パーツの擦過痕 | 质检项描述，需根据品类、场景等具体判断。 |
 | 五金开裂 | Hardware cracks | 金属パーツのひび割れ | 质检项描述，需根据品类、场景等具体判断。 |
 | 五金抛光 | Hardware polishing | 金属つや出し | 质检项描述，需根据品类、场景等具体判断。 |
@@ -654,7 +654,7 @@ Total unique terms: 4450
 | 免税字样 | Duty-free | 免税表記 | 免税商品标识 |
 | 免税店直发 | Direct Shipping (Duty-Free Store) | 免税店直送 | 直发模式的一种 |
 | 免费物流 | Free Shipping | 無料配送 | 标准时效的物流选项，买家商详页的空运 物流选项框之一。 |
-| 免退货服务费 | Free Returns Processing |  | XBB买家侧，免退货服务费券名称。可抵₽899的退货服务费用。（签收后无理由退货、拒收包裹或超时未取件退回，均需支付 ₽899 的服务费，用于覆盖退货处理成本。） |
+| 免退货服务费 | Free Returns Processing | 返品手数料無料 | XBB买家侧，免退货服务费券名称。可抵₽899的退货服务费用。（签收后无理由退货、拒收包裹或超时未取件退回，均需支付 ₽899 的服务费，用于覆盖退货处理成本。） |
 | 免鉴直发 | Direct Shipping | 特例鑑定商品直送 | 商家库存出价->用户下单->商家仓接单-打包->物流揽收 清关->用户 |
 | 兑现费 | Cash Out Fee | 引き出し手数料 |  |
 | 入仓 | Received by POIZON | 入庫 | 指商品被POIZON仓库接收并完成入库的状态，常用于卖家发货后商品进入平台仓储环节的描述，供卖家和内部人员追踪商品仓储流程。 |
@@ -810,10 +810,10 @@ Total unique terms: 4450
 | 净增长spu数 | SPU Qty_Net Growth | SPU純増数 | 相比上周期在线spu数的增长值 |
 | 凸起/变形/鼓包 | Bulge/deformation | 凸起/変形/膨らみ | 质检项描述，需根据品类、场景等具体判断。 |
 | 凸起变形 | Bulge deformation | 突起状の変形 | 质检项描述，需根据品类、场景等具体判断。 |
-| 凹坑 | Dents | くぼみ | 质检项描述，需根据品类、场景等具体判断。 |
-| 凹坑/掉漆 | Dents/paint peeling | くぼみ/塗装剥がれ | 质检项描述，需根据品类、场景等具体判断。 |
-| 凹坑，变形 | Dents, deformation | くぼみ、変形 | 质检项描述，需根据品类、场景等具体判断。 |
-| 凹陷 | Dents | へこみ | 表面凹陷 |
+| 凹坑 | Dents | 凹み | 质检项描述，需根据品类、场景等具体判断。 |
+| 凹坑/掉漆 | Dents/paint peeling | 凹み/塗装剥がれ | 质检项描述，需根据品类、场景等具体判断。 |
+| 凹坑，变形 | Dents, deformation | 凹み、変形 | 质检项描述，需根据品类、场景等具体判断。 |
+| 凹陷 | Dents | 凹み | 表面凹陷 |
 | 出仓单 | Outbound order | 出庫リスト | 用于记录商品从仓库出库信息的单据，包含商品名称、数量、出库时间等内容，供卖家在内部管理仓储及清关流程时使用。 |
 | 出价 | List | 出品 | 动词。什么是商品出价？ 当多个商家同时销售同一款商品时，POIZON采用“商家竞价，优者胜出”的模式。 在这种模式下，所有商家想要售卖商品，需要找到该商品，设定出售价格。时效快或者价格低的商品能在竞价中胜出，在得物或者POIZON APP展示给消费者。 |
 | 出价/订单管理 | Listing/Order Management | 出品・オーダー管理 | POIZON APP卖家中心页菜单 |
@@ -860,6 +860,7 @@ Total unique terms: 4450
 | 分享后可抽 | Share to Enter | シェアして参加 | XBB用户抽奖页活动UI |
 | 分单号 | HAWB No. | HAWB No. | 空运 |
 | 分拣费 | Additional Handling Fee | 仕分け料金 | 批量发货场景，如果卖家发货商品数量大于等于9件，且卖家未按照要求做分类打包和贴标签，则仓库需要在分拣完成节点回传卖家不规范操作数量,系统按用照当地的收费标准收取卖家增值服务费 |
+| 分期支付 | Pay in Installments | 分割払い | C端消费者支付方式选项 |
 | 分货分仓费 | Inventory Allocation Fee | 在庫配分手数料 | 保税模式平台服务费项之一。   保税仓仓间调拨服务指由POIZON发起，指定物流服务商为商家完成包括但不限于本地仓储及运输及关务服务：  （1）本地仓储服务：为商家的货物提供转出仓拣货、打包、库内打托；转入仓仓内卸货、理货、上架等服务。  （2）本地运输服务：为商家的货物提供跨保税园区间的运输服务。  （3）关务服务：为商家的货物提供保税仓间调拨申报等关务服务。  （4）系统建单服务：为商家自动生成调拨单据的服务。 |
 | 分销商已下订单 | Order Placed | オーダー受付済み | B2B订单物流轨迹中的主节点。（寄售渠道） |
 | 分销站 | POIZON RESELL | POIZON RESELL | 独立分销站的官方网站名称表达 |
@@ -2219,7 +2220,7 @@ Total unique terms: 4450
 | 按钮 | Button | ボタン |  |
 | 按钮变形，按扣开合难 | Button deformation, difficult to open and close | ボタン変形、開閉不良 | 质检项描述，需根据品类、场景等具体判断。 |
 | 按钮错位，按钮不合 | Button misalignment/mismatch | ボタン位置、ボタンの不良 | 质检项描述，需根据品类、场景等具体判断。 |
-| 按键有污渍、划痕、磕碰等 | Stains, scratches, and dents on buttons | ボタンに汚れ、擦過痕、凹みなど | 质检项描述，需根据品类、场景等具体判断。 |
+| 按键有污渍、划痕、磕碰等 | Stains, scratches, and dents on buttons | ボタンに汚れ、擦過痕、打痕など | 质检项描述，需根据品类、场景等具体判断。 |
 | 挽回订单 | Prevented loss of orders (total) | 復活オーダー | 通过履约规则等措施成功规避潜在损失的订单 |
 | 捏合手势 | Pinch | ピンチアウト | 盘货界面的画布操作 |
 | 损坏，起泡鼓包，起皮等 | Damage, bubbling, blistering, peeling, etc. | 破損、膨れ、剥がれなど | 质检项描述，需根据品类、场景等具体判断。 |
@@ -2377,6 +2378,7 @@ Total unique terms: 4450
 | 新增有效企业商家数 | New Business Seller Qty Sold | GMV基準を達成した企業出品者数 | 入驻日开始90天内 + 卖家粒度月GMV>= 3w的企业商家 |
 | 新客 | New | 新規購入者 |  |
 | 新币 | SGD | SGD |  |
+| 新年送礼季优惠券 | New Year's Gifting | 新年ギフトシーズン限定クーポン | 新年送礼季优惠券的营销标签 |
 | 新晋国潮 | Emerging China-Chic | 最新中国風トレンド | 维度/类目枚举值 |
 | 新版 | Latest season | 最新バージョン | 新款版本 |
 | 新百伦 | New Balance | New Balance | New Balance |
@@ -2430,7 +2432,7 @@ Total unique terms: 4450
 | 无眼镜布 | Missing glasses cloth | メガネ拭きなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 无眼镜盒 | Missing glasses case | メガネケース欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 无眼镜袋 | Missing glasses pouch | メガネポーチなし | 质检项描述，需根据品类、场景等具体判断。 |
-| 无礼盒内标 | Missing gift box inner label | ギフトボックス内部ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
+| 无礼盒内标 | Missing gift box inner label | ギフトボックス内ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 无纽扣 | Missing button | ボタンなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 无绳子 | Missing cord | 紐なし | 质检项描述，需根据品类、场景等具体判断。 |
 | 无耳堵 | Missing earplug | イヤープラグなし | 质检项描述，需根据品类、场景等具体判断。 |
@@ -2574,7 +2576,7 @@ Total unique terms: 4450
 | 机芯内 | Movement interior | ムーブメント内部 | 质检项描述，需根据品类、场景等具体判断。 |
 | 机芯内-奢 | Movement interior - luxury | ムーブメント内部（ラグジュアリー） | 质检项描述，需根据品类、场景等具体判断。 |
 | 机芯日差、偏振、摆幅等过低或过高 | Excessive or insufficient daily rate, beat error, or amplitude | ムーブメントの誤差、偏光、振動幅などが過度に低いまたは高い | 质检项描述，需根据品类、场景等具体判断。 |
-| 机芯有污渍、划痕、磕碰等 | Stains, scratches, and dents on movement | ムーブメントに汚れ、擦過痕、凹みなど | 质检项描述，需根据品类、场景等具体判断。 |
+| 机芯有污渍、划痕、磕碰等 | Stains, scratches, and dents on movement | ムーブメントに汚れ、擦過痕、打痕など | 质检项描述，需根据品类、场景等具体判断。 |
 | 机芯类型 | Movement type | ムーブメント種類 | 仅限用于商品用户评论Reviews发布时会展示可供勾选的标签，按商品类目会有不同对应展示。请参考：[‌‍‍‬‌‌‍‍‍﻿⁠‬⁠﻿‍‍‍⁠‌‍‌‬⁠‍PRD-311667_Reviews发布链路优化_标签配置_翻译需求 - 飞书云文档](https://poizon.feishu.cn/wiki/KxQRw5NJQirT1BkHSXhcaqCZnWg?sheet=FGovl4) |
 | 机芯维修 | Movement repaired | ムーブメントの修理痕跡 | 质检项描述，需根据品类、场景等具体判断。 |
 | 杂质含量高 | Excessive impurities | 不純物がたくさん含まれている | 质检项描述，需根据品类、场景等具体判断。 |
@@ -2711,7 +2713,7 @@ Total unique terms: 4450
 | 污渍&染色 | Stains & dyes | 汚れ＆色移り | 质检项描述，需根据品类、场景等具体判断。 |
 | 污渍/染色 | Stains/dyes | 汚れ/色移り | 质检项描述，需根据品类、场景等具体判断。 |
 | 污渍/氧化 | Stains/oxidation | 汚れ/酸化 | 质检项描述，需根据品类、场景等具体判断。 |
-| 污渍/水渍 | Stains/water stains | 汚れ・水シミ | 质检项描述，需根据品类、场景等具体判断。 |
+| 污渍/水渍 | Stains/water stains | 汚れ/水シミ | 质检项描述，需根据品类、场景等具体判断。 |
 | 污渍/水渍/染色/泛黄 | Stains/water stains/dyes/yellowing | 汚れ、水シミ、色移り、黄ばみ | 质检项描述，需根据品类、场景等具体判断。 |
 | 污渍/泛黄 | Stains/yellowing | 汚れ/黄ばみ | 质检项描述，需根据品类、场景等具体判断。 |
 | 污渍/泛黄/磨损 | Stains/yellowing/wear and tear | 汚れ/黄ばみ/磨り減り | 质检项描述，需根据品类、场景等具体判断。 |
@@ -2956,18 +2958,18 @@ Total unique terms: 4450
 | 瑞表德表 | Swiss and German Watches | スイス＆ドイツ製ウォッチ | 维度/类目枚举值 |
 | 瓶口 | Bottle Neck | 瓶の口 | 鉴别拍摄点位 |
 | 瓶口螺旋 | Bottle Top Screw | ボトルキャップスクリュー | 鉴别拍摄点位 |
-| 瓶帽瑕疵 | Bottle cap defects | キャップの不良 | 质检项描述，需根据品类、场景等具体判断。 |
-| 瓶帽破损/不完整 | Damaged/incomplete bottle cap | 蓋の破損 | 质检项描述，需根据品类、场景等具体判断。 |
+| 瓶帽瑕疵 | Bottle cap defects | ボトルキャップの不良 | 质检项描述，需根据品类、场景等具体判断。 |
+| 瓶帽破损/不完整 | Damaged/incomplete bottle cap | ボトルキャップの破損 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶底 | Bottle bottom | ボトル底 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶牙断裂 | Bottleneck broken | 瓶口破損 | 质检项描述，需根据品类、场景等具体判断。 |
-| 瓶盖 | Bottle cap | ボトルキャップ | 质检项描述，需根据品类、场景等具体判断。 |
+| 瓶盖 | Bottle cap | ボトルの蓋 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶身 | Bottle | ボトル | 鉴别拍摄点位 |
 | 瓶身开裂 | Cracked bottle body | ボトルのひび割れ | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶身打孔 | Drilled hole in the bottle | ボトルボディに穴をあけた痕跡 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶身打洞 | Punctured bottle body | ボトルに穴が存在 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶身瑕疵 | Bottle body defects | ボトルの不良 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶身破损 | Damaged bottle | ボトル本体破損 | 质检项描述，需根据品类、场景等具体判断。 |
-| 瓶身磕碰 | Bottle dents | ボトルに傷・凹みあり | 质检项描述，需根据品类、场景等具体判断。 |
+| 瓶身磕碰 | Bottle dents | ボトルに打痕あり | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶身贴纸破损 | Damaged bottle sticker | ボトルシールの破損 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶颈划痕 | Neck scratches | ボトルネックの擦過痕 | 质检项描述，需根据品类、场景等具体判断。 |
 | 瓶颈破损 | Damaged neck | ボトルネックの破損 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -3098,12 +3100,12 @@ Total unique terms: 4450
 | 磁吸扣 | Magnetic clasp | マグネットバックル | 质检项描述，需根据品类、场景等具体判断。 |
 | 磕印 | Dent marks | 打痕 | 质检项描述，需根据品类、场景等具体判断。 |
 | 磕痕 | Dents | 打痕 | 质检项描述，需根据品类、场景等具体判断。 |
-| 磕碰 | Bumps | 傷 | 质检项描述，需根据品类、场景等具体判断。 |
-| 磕碰/凹坑 | Bumps/dents | 衝突/くぼみ | 质检项描述，需根据品类、场景等具体判断。 |
-| 磕碰/坑陷 | Bumps/dents | 凹み | 质检项描述，需根据品类、场景等具体判断。 |
-| 磕碰/磨损 | Bumps/wear and tear | キズ/磨り減り | 质检项描述，需根据品类、场景等具体判断。 |
-| 磕碰、凹坑 | Bumps/dents | 打痕、くぼみ | 质检项描述，需根据品类、场景等具体判断。 |
-| 磕碰、磨损 | Dents/wear and tear | 凹み、磨り減り | 质检项描述，需根据品类、场景等具体判断。 |
+| 磕碰 | Bumps | 打痕 | 质检项描述，需根据品类、场景等具体判断。 |
+| 磕碰/凹坑 | Bumps/dents | 打痕/凹み | 质检项描述，需根据品类、场景等具体判断。 |
+| 磕碰/坑陷 | Bumps/dents | 打痕/凹み | 质检项描述，需根据品类、场景等具体判断。 |
+| 磕碰/磨损 | Bumps/wear and tear | 打痕/磨り減り | 质检项描述，需根据品类、场景等具体判断。 |
+| 磕碰、凹坑 | Bumps/dents | 打痕、凹み | 质检项描述，需根据品类、场景等具体判断。 |
+| 磕碰、磨损 | Dents/wear and tear | 打痕、磨り減り | 质检项描述，需根据品类、场景等具体判断。 |
 | 磨损 | Wear and tear | 磨り減り | 质检项描述，需根据品类、场景等具体判断。 |
 | 磨损掉漆 | Abrasion/paint peeling | 磨り減り/塗装剥がれ | 质检项描述，需根据品类、场景等具体判断。 |
 | 磨痕 | Wear marks | 研磨痕 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -3277,7 +3279,7 @@ Total unique terms: 4450
 | 缺少信息页 | Missing information page | 情報ページの不備 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少其他配件 | Missing other accessories | その他の付属品欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少内塞 | Missing inner plug | コルクなし | 质检项描述，需根据品类、场景等具体判断。 |
-| 缺少内标 | Missing inner label | 内側タグなし | 质检项描述，需根据品类、场景等具体判断。 |
+| 缺少内标 | Missing inner label | 内ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少内隔片/垫片 | Missing inner spacer/gasket | 内側スペーサー・ガスケット欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少出库单配件 | Missing outbound order accessories | 出庫リスト付属品不足 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少刻印 | Missing lettering | 刻印欠落 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -3311,7 +3313,7 @@ Total unique terms: 4450
 | 缺少官方授权章 | Missing official authorization seal | 公式認定スタンプなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少封层/封条/封口贴 | Missing sealer/seal/seal sticker | 保護フィルム・開封防止シール・封かんシール欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少封条 | Missing seal | 開封防止シール欠落 | 质检项描述，需根据品类、场景等具体判断。 |
-| 缺少封条/封层 | Missing seal/sealing layer | 開封防止シール保護フィルム欠落 | 质检项描述，需根据品类、场景等具体判断。 |
+| 缺少封条/封层 | Missing seal/sealing layer | 開封防止シール/保護フィルム欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少小标 | Missing small label | サブタグ欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少底标 | Missing bottom label | 底ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少弹力球 | Missing bouncy ball | スーパーボールの欠落 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -3331,7 +3333,7 @@ Total unique terms: 4450
 | 缺少粉笔/铅笔 | Missing chalk/pencil | チョーク/鉛筆なし | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少背标 | Missing back label | バックラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少芯片 | Missing chip | チップ欠落 | 质检项描述，需根据品类、场景等具体判断。 |
-| 缺少花盒/塑封袋/刷子/勺子类 | Missing floral design box/plastic encapsulation bag/brush/spoon, etc. | フラワーボックス・ビニール袋・ブラシ・さじ類欠落 | 质检项描述，需根据品类、场景等具体判断。 |
+| 缺少花盒/塑封袋/刷子/勺子类 | Missing floral design box/plastic encapsulation bag/brush/spoon, etc. | デザインボックス/ビニール袋/ブラシ/さじ類欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少表带圈 | Missing strap loop | 時計ベルト欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少袖标 | Missing sleeve label | 袖タグ欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少说明书 | Missing user manual | 取扱説明書不備 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -3485,7 +3487,7 @@ Total unique terms: 4450
 | 色差、流纹，银丝，拉伤、无明显 | Color difference, flow marks, silver streaks, surface scratches, no visible defects | 色差、流れ跡、銀糸状痕、傷、目立たない | 质检项描述，需根据品类、场景等具体判断。 |
 | 色差，脱色 | Color discrepancy, fading | 色差、色落ち | 质检项描述，需根据品类、场景等具体判断。 |
 | 色斑/色点 | Color stains/spots | 色ムラ/色点 | 质检项描述，需根据品类、场景等具体判断。 |
-| 色斑/色点/凹凸点/杂点 | Color spots/dots/bumps/specks | 色ムラ、色点、表面凹凸、異点 | 质检项描述，需根据品类、场景等具体判断。 |
+| 色斑/色点/凹凸点/杂点 | Color spots/dots/bumps/specks | 色ムラ、色点、凹み、異点 | 质检项描述，需根据品类、场景等具体判断。 |
 | 艺人 | Artist | 職人 | 维度/类目枚举值 |
 | 艺术品 | Art | アート・美術品 | 维度/类目枚举值 |
 | 芯片 | Chip | チップ | 鉴别拍摄点位 |
@@ -3560,7 +3562,7 @@ Total unique terms: 4450
 | 表带 | Watch strap | 時計ベルト | 质检项描述，需根据品类、场景等具体判断。 |
 | 表带-奢 | Watch strap - luxury | 時計ベルト（ラグジュアリー） | 质检项描述，需根据品类、场景等具体判断。 |
 | 表带外侧 | Watch strap outer side | 時計ベルト外側 | 质检项描述，需根据品类、场景等具体判断。 |
-| 表带有污渍、划痕、磕碰等 | Stains, scratches, and dents on watch strap | 腕時計ベルトに汚れ、擦過痕、凹みなどあり | 质检项描述，需根据品类、场景等具体判断。 |
+| 表带有污渍、划痕、磕碰等 | Stains, scratches, and dents on watch strap | 腕時計ベルトに汚れ、擦過痕、打痕などあり | 质检项描述，需根据品类、场景等具体判断。 |
 | 表带材质不符（硅胶&针织） | Strap material mismatch (silicone & knit) | 腕時計ベルト素材が不一致（シリコン＆ニット） | 质检项描述，需根据品类、场景等具体判断。 |
 | 表带鉴别点磨损缺失、无法确认工艺是否为原装 | Authentication points on the strap are worn or missing; unable to confirm whether the manufacturing is original | 腕時計ベルトに磨り減り・欠損あり純正かどうか確認不能 | 质检项描述，需根据品类、场景等具体判断。 |
 | 表底壳 | Watch case back | 裏蓋 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -4103,7 +4105,7 @@ Total unique terms: 4450
 | 限量尖货 | Limited Editions | 数量限定商品 | 维度/类目枚举值 |
 | 院线/医美 | Medical Aesthetics & Supplies | 美容＆医療機関 | 维度/类目枚举值 |
 | 陶瓷制品 | Ceramics | 陶磁器 | 质检项描述，需根据品类、场景等具体判断。 |
-| 陶瓷部件磕碰 | Ceramic parts dents | セラミック部品キズ | 质检项描述，需根据品类、场景等具体判断。 |
+| 陶瓷部件磕碰 | Ceramic parts dents | セラミック部品の打痕 | 质检项描述，需根据品类、场景等具体判断。 |
 | 隐私 | Privacy | プライバシー | 指个人或组织对其自身信息的控制权，包括信息不被未授权获取、使用和披露的权利，通常涉及个人数据、敏感信息等的保护与管理。 |
 | 隐私政策 | Privacy Policy | プライバシーポリシー | 用于规范商家在履约过程中对用户个人信息的收集、使用、存储、保护及共享等行为的政策文件，旨在保障用户隐私安全并明确双方权利义务。 |
 | 隐私权协议 | Privacy Policy | プライバシーポリシー | 招商网站底部表达结构 |
@@ -4187,7 +4189,7 @@ Total unique terms: 4450
 | 非原装肩带 | Non-original shoulder strap | 非純正のストラップ | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装螺丝 | Non-original screw | 非純正のネジ | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装表冠 | Non-original crown | 非純正のクラウン | 质检项描述，需根据品类、场景等具体判断。 |
-| 非原装表圈 | Non-original bezel | 非純正の腕時計ベゼル | 质检项描述，需根据品类、场景等具体判断。 |
+| 非原装表圈 | Non-original bezel | 非純正のベゼル | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装表壳 | Non-original watchcase | 非純正の時計ケース | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装表梢 | Non-original watch pin | 非純正バネ棒 | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装表盒 | Non-original watch box | 非純正ウォッチボックス | 质检项描述，需根据品类、场景等具体判断。 |
