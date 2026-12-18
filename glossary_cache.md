@@ -1,10 +1,10 @@
 ## POIZON Glossary (Cached)
 
-Last updated: 2026-12-17 08:18
+Last updated: 2026-12-18 07:59
 
-Sources: POIZON - User Facing (Legacy)'s Glossary (4433 terms), POIZON - Internal Facing's Glossary (295 terms), POIZON 商品词库 (31 terms)
+Sources: POIZON - User Facing (Legacy)'s Glossary (4437 terms), POIZON - Internal Facing's Glossary (295 terms), POIZON 商品词库 (31 terms)
 
-Total unique terms: 4452
+Total unique terms: 4456
 
 | Chinese | English | Japanese | Description |
 |---------|---------|----------|-------------|
@@ -688,6 +688,7 @@ Total unique terms: 4452
 | 入驻卖家数-动销卖家数转化率 | CVR of registered sellers to registered sellers with sales | 出店完了の出品者数－販売実績を有する出品者数のコンバージョン率 | 周期时间内完成入驻并且完成动销卖家占入驻卖家的比例 |
 | 入驻成功 | Registration completed | 出店完了 | 商家完成从注册至平台入驻的整体流程。 |
 | 入驻指南 | Get Started | 出店ガイド | POIZON招商网站框架“知识课堂”下的子标题 |
+| 全品类鉴别券包 | Universal | すべてのカテゴリー | 鉴别充值折扣页面的券包名称。适用于站内全品类在线鉴别服务。 |
 | 全地区露出 | Buy Box (Nationwide) | 表示可能価格（全地域） | 限保税场景，指商品在所有买家地区均可被买家看到的露出状态，原「中国买家可见」更名为「全地区露出」，用于展示商品在全国范围内可露出的价格。 |
 | 全屋定制 | Whole-House Customization | 住まいのカスタマイズ | 一级类目 |
 | 全拔鞋垫 | Full insole pull | インソール全抜き | 鞋垫全拔出 |
@@ -974,20 +975,20 @@ Total unique terms: 4452
 | 包装无中文标签 | No Chinese label on packaging | 包装に中国語ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装材质 | Packaging material | 包装材質 | 发货单填写规范中的一项内容，包括纸箱、塑料托盘、再生木托等多种类型 |
 | 包装污渍 | Packaging stains | 包装汚れ | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒 | Packaging box | 包装箱 | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒-内衬褶皱 | Packaging box - wrinkled lining | 包装箱（裏地）のシワ | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒-无中文标签 | Packaging box - no Chinese label | 包装箱－中国語ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒不配套 | Mismatched packaging box | 包装箱の不一致 | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒划痕 | Packaging box scratches | 包装箱の擦過痕 | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒完好 | Good Box | パッケージボックス異常なし | 指商品的包装盒子在外观及结构上保持完整、无破损、无变形等良好状态，符合相关质量标准和要求。 |
-| 包装盒损坏 | Damaged Box | パッケージボックス破損 | 指商品在运输、存储或处理过程中，其外包装盒出现破损、开裂、变形等物理损坏的情况。 |
-| 包装盒掉漆 | Packing box paint peeling | 包装箱の塗装剥がれ | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒无中文标签 | No Chinese label on packaging box | 包装箱に中国語ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒破损 | Damaged packaging box | 包装箱の破損 | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒缺失 | Missing packaging box | パッケージボックス欠落 | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒 | Packaging box | 包装ボックス | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒-内衬褶皱 | Packaging box - wrinkled lining | 包装ボックス（裏地）のシワ | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒-无中文标签 | Packaging box - no Chinese label | 包装ボックス－中国語ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒不配套 | Mismatched packaging box | 包装ボックスの不一致 | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒划痕 | Packaging box scratches | 包装ボックスの擦過痕 | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒完好 | Good Box | 包装ボックス異常なし | 指商品的包装盒子在外观及结构上保持完整、无破损、无变形等良好状态，符合相关质量标准和要求。 |
+| 包装盒损坏 | Damaged Box | 包装ボックス破損 | 指商品在运输、存储或处理过程中，其外包装盒出现破损、开裂、变形等物理损坏的情况。 |
+| 包装盒掉漆 | Packing box paint peeling | 包装ボックスの塗装剥がれ | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒无中文标签 | No Chinese label on packaging box | 包装ボックスに中国語ラベルなし | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒破损 | Damaged packaging box | 包装ボックスの破損 | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒缺失 | Missing packaging box | 包装ボックス欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装盒褪色 | Packing box faded | 包装箱の色褪せ | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装盒褶皱 | Packing box wrinkles | 包装盒のシワ | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装盒（指礼盒和原盒 | Packaging box (gift box & original box) | 包装箱（ギフトボックス・オリジナルボックス） | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装盒（指礼盒和原盒 | Packaging box (gift box & original box) | 包装ボックス（ギフトボックス・オリジナルボックス） | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装破损 | Damaged packaging | 包装の破損 | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装袋&盒 | Packaging bag & box | パッケージバッグ＆ボックス | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装袋/盒 | Packaging bag/box | パッケージバッグ/ボックス | 质检项描述，需根据品类、场景等具体判断。 |
@@ -996,7 +997,7 @@ Total unique terms: 4452
 | 包装袋缺失 | Missing packaging bag | パッケージバッグ欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装褪色 | Faded packaging | 包装の色褪せ | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装褶皱 | Packaging wrinkles | 包装のシワ | 质检项描述，需根据品类、场景等具体判断。 |
-| 包装褶皱，折痕，水渍，染色，污染，涂鸦，信息被遮挡，褪色；包装盒不匹配 | Packaging wrinkles, creases, water stains, dye marks, contamination, scribble, obscured info, fading; mismatched packaging box | 包装のシワ、折り跡、水シミ、色移り、汚れ、落書き、情報の隠れ、色褪せ。包装箱不一致 | 质检项描述，需根据品类、场景等具体判断。 |
+| 包装褶皱，折痕，水渍，染色，污染，涂鸦，信息被遮挡，褪色；包装盒不匹配 | Packaging wrinkles, creases, water stains, dye marks, contamination, scribble, obscured info, fading; mismatched packaging box | 包装のシワ、折り跡、水シミ、色移り、汚れ、落書き、情報の隠れ、色褪せ。包装ボックス不一致 | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装配件假 | Packaging & accessories are off | パッケージ付属品が偽物 | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装配件假且商品存疑 | Packaging & accessories are off, and the product authenticity is uncertain | 包装・付属品が偽物で、商品にも疑義あり | 质检项描述，需根据品类、场景等具体判断。 |
 | 包装重瑕 | Damaged Box | パッケージに重度の不良箇所あり |  |
@@ -1491,6 +1492,7 @@ Total unique terms: 4452
 | 境外银行账号信息 | Foreign Bank Account Information | 海外銀行口座情報 | 用于描述商家在境外开设的银行账户相关信息，供卖家和内部人员在资金管理场景下使用。 |
 | 增值服务 | Value-added service | オプションサービス | 指在基础服务之外，为提升用户体验、仓内为了满足特定需求或增加产品附加值而提供的额外服务。 |
 | 增值税 | VAT | 付加価値税（VAT） |  |
+| 增值税代扣代缴 | Withholding VAT |  | 商家账单项。俄罗斯地区的增值税，由第三方（通常是平台）在交易发生时从款项中扣除并代为缴纳。 |
 | 增长激励费 | Performance incentive fee | 事業成長支援サービス料 | 欧洲托管业务中,平台与商家签署了「业务增长激励协议」:当平台在约定的计算周期内,帮助商家达成约定的业务增长指标(如GMV借长、匹配率/上架率/履约率提升等)时,平台有权就该计算周期,从原本应支付给商家的结算款项中,直接扣减一笔"增长激励费",作为平台运营支持产生的服务费： |
 | 备案 | Declaration | 申請 | 即保税商品备案 |
 | 备案不通过 | Declaration Rejected | 申請不通過 | 保税备案管理->平台代备案的单据状态 |
@@ -1529,8 +1531,8 @@ Total unique terms: 4452
 | 外包装盒破损 | Damaged outer packaging | 外装箱に破損あり | 质检项描述，需根据品类、场景等具体判断。 |
 | 外包装盒褶皱 | Wrinkles on outer packaging | 外装箱にシワあり | 质检项描述，需根据品类、场景等具体判断。 |
 | 外包装盒贴纸 | Sticker on outer packaging | 外装箱にステッカーあり | 质检项描述，需根据品类、场景等具体判断。 |
-| 外包装盒轻微破损 | Outer packaging slightly damaged | 外箱箱に軽微な破損あり | 质检项描述，需根据品类、场景等具体判断。 |
-| 外包装盒轻微破碎 | Outer packaging slightly damaged | 外箱に軽微な破損あり | 质检项描述，需根据品类、场景等具体判断。 |
+| 外包装盒轻微破损 | Outer packaging slightly damaged | 外装箱に軽微な破損あり | 质检项描述，需根据品类、场景等具体判断。 |
+| 外包装盒轻微破碎 | Outer packaging slightly damaged | 外装箱に軽微な破損あり | 质检项描述，需根据品类、场景等具体判断。 |
 | 外包装破损 | Broken outer packaging | 外装に破損あり | 质检项描述，需根据品类、场景等具体判断。 |
 | 外包装破损占比 | Damaged Packaging Proportion | 外装の破損率 | 外包装破损问卷数/外包装问题填答问卷数 |
 | 外包装箱瑕疵 | Outer packing carton defects | 外装箱に不良箇所あり | 质检项描述，需根据品类、场景等具体判断。 |
@@ -2165,7 +2167,7 @@ Total unique terms: 4452
 | 拆封查验 | QC with unpacking | 品質検査（開封） | 需拆封检验 |
 | 拆封痕迹 | Traces of unsealing | 開封痕跡 | 质检项描述，需根据品类、场景等具体判断。 |
 | 拆托费 | Depalletizing fee | デパレタイズ料 | 根据商家货品形态，如需要进行拆托、打托服务的，我们将收取对应操作费用 |
-| 拆预包/拆套 | Unpack/Dekitting | 事前梱包・セット商品開梱 | POIZON仓内增值服务选项 |
+| 拆预包/拆套 | Unpack/Dekitting | 事前梱包/セット分解 | POIZON仓内增值服务选项 |
 | 拉杆 | Telescopic Handle | 伸縮ハンドル | 质检项描述，需根据品类、场景等具体判断。 |
 | 拉链 | Zipper | ファスナー | 鉴别拍摄点位 |
 | 拉链-奢服 | Zipper - luxury apparel | ファスナー（ラグジュアリーアパレル） | 质检项描述，需根据品类、场景等具体判断。 |
@@ -2836,7 +2838,7 @@ Total unique terms: 4452
 | 漏气 | Air leakage | 空気漏れ | 质检项描述，需根据品类、场景等具体判断。 |
 | 漏液 | Liquid leakage | 液漏れ | 质检项描述，需根据品类、场景等具体判断。 |
 | 漏装短装 | Missing or insufficient parts | 付属品不足 | 质检项描述，需根据品类、场景等具体判断。 |
-| 漏装短装错装（零配件，密封圈，包装盒，说明书，合格证等错漏装） | Missing, insufficient, or incorrect components (accessories, sealing ring, packaging boxes, manuals, certificate of conformity, etc.) | 同梱漏れ、付属品点数不一致、入れ間違い（部品・付属品、シールリング、外装箱、取扱説明書、品質証明書など） | 质检项描述，需根据品类、场景等具体判断。 |
+| 漏装短装错装（零配件，密封圈，包装盒，说明书，合格证等错漏装） | Missing, insufficient, or incorrect components (accessories, sealing ring, packaging boxes, manuals, certificate of conformity, etc.) | 同梱漏れ、付属品点数不一致、入れ間違い（部品・付属品、シールリング、包装ボックス、取扱説明書、品質証明書など） | 质检项描述，需根据品类、场景等具体判断。 |
 | 演出场厅不符 | Mismatched performance hall | 公演会場が不一致 | 质检项描述，需根据品类、场景等具体判断。 |
 | 演出场所不符 | Mismatched performance venue | 公演会場が不一致 | 质检项描述，需根据品类、场景等具体判断。 |
 | 演出场次不符 | Mismatched performance time | 公演回次が不一致 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -2887,7 +2889,7 @@ Total unique terms: 4452
 | 版本过旧，无样本支持 | Version too old, no sample for reference | バージョンが古すぎるため、サンプルがない | 质检项描述，需根据品类、场景等具体判断。 |
 | 版本问题 | Version issue | バージョンの問題 | 质检项描述，需根据品类、场景等具体判断。 |
 | 牛仔裤 | Jeans | ジーンズ |  |
-| 物料加工 | Material processing | 資材加工 | POIZON仓内增值服务选项 |
+| 物料加工 | Material processing | 梱包資材加工 | POIZON仓内增值服务选项 |
 | 物料加工费 | Material processing fee | 梱包資材加工料 | 对手表礼盒进行加工折叠组装 |
 | 物料组套 | Material kitting | 商品同梱 | POIZON仓内增值服务选项 |
 | 物料组套费 | Material kitting fee | 商品同梱料 | 亚太--组套：套装商品/商品和商品配件/包装分离/包装未组装状态到仓,需要进行组套服务 |
@@ -2929,6 +2931,7 @@ Total unique terms: 4452
 | 球类运动 | Ball Sports | 球技スポーツ | 维度/类目枚举值 |
 | 球衣 | Jersey | ユニフォーム | 鉴别拍摄点位 |
 | 球鞋 | Sneaker | スニーカー | 品类名 |
+| 球鞋&潮流服饰 | Sneakers & Streetwear | 一般商品 | 鉴别充值折扣页面的券包名称。适用于球鞋、潮流服饰及其他非奢侈品类商品的在线鉴别服务。 |
 | 理货 | Inbound Inspection | 検数 | 在货物入库过程中，对商品的数量、质量、包装等进行检查和核对的操作，确保货物信息与相关单据一致，为后续的仓储管理提供准确数据支持。 |
 | 理货差异报告 | Inbound Inspection Report | 検数差異報告 | 保税模式下的仓库收货差异情况报告 |
 | 理货报告 | Inbound Inspection Report | 検数報告 | 到仓理货报告，商家可点击进入查看仓库推送的具体服务及数量信息 |
@@ -3283,7 +3286,7 @@ Total unique terms: 4452
 | 缺少内隔片/垫片 | Missing inner spacer/gasket | 内側スペーサー・ガスケット欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少出库单配件 | Missing outbound order accessories | 出庫リスト付属品不足 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少刻印 | Missing lettering | 刻印欠落 | 质检项描述，需根据品类、场景等具体判断。 |
-| 缺少包装盒 | Missing packaging box | 包装箱欠落 | 质检项描述，需根据品类、场景等具体判断。 |
+| 缺少包装盒 | Missing packaging box | 包装ボックス欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少包装袋贴纸 | Missing packaging bag sticker | パッケージバッグのステッカー欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少卡片 | Missing card | カードの欠落 | 质检项描述，需根据品类、场景等具体判断。 |
 | 缺少卡牌 | Missing card | カード欠落 | 质检项描述，需根据品类、场景等具体判断。 |
@@ -3653,6 +3656,7 @@ Total unique terms: 4452
 | 设为默认 | Set as default | デフォルトとして設定 | 将某个选项或设置指定为系统默认使用的状态，当用户未进行特别选择时，系统会自动应用此默认设置。在商家履约流程中，可能涉及将特定的履约方式、地址、模板等设置为默认选项，以简化操作流程。 |
 | 设计 | Design | デザイン | 指将艺术、科技、商业等元素相结合，通过规划、构思和创作，赋予产品、界面、环境等以特定形态、功能和美学价值的过程，常用于电商领域的视觉呈现、用户体验优化等方面。 |
 | 设计师 | Designer | デザイナー | 维度/类目枚举值 |
+| 设计师品牌&奢品 | Designer & Luxury Goods | ラグジュアリー商品 | 鉴别充值折扣页面的券包名称。适用于设计师品牌及奢侈品类商品的在线鉴别服务。 |
 | 访问 | Visit/Access | アクセス | 指用户或系统进入、浏览或使用某个网站、应用程序、页面或功能的行为动作。 |
 | 访问uv/pv价值 | UV/PV Value_Access | アクセスUV・PVの価値 | 一般为gmv（区分直接或间接）除以商详访问uv/pv |
 | 证书 | Certificate | 証明書 | 用于证明特定事实、资格、权利或成就的官方文件或凭证，通常由相关机构、组织或权威部门颁发。 |
@@ -4160,7 +4164,7 @@ Total unique terms: 4452
 | 非原装包装垫板 | Non-original packaging plate | 非純正品の梱包用マット | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装包装条码 | Non-original packaging barcode | 非純正のの梱包用バーコード | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装包装海绵 | Non-original packaging sponge | 非純正の梱包用スポンジ | 质检项描述，需根据品类、场景等具体判断。 |
-| 非原装包装盒 | Non-original packaging box | 非純正パッケージボックス | 质检项描述，需根据品类、场景等具体判断。 |
+| 非原装包装盒 | Non-original packaging box | 非純正包装ボックス | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装包装袋 | Non-original packaging bag | 非純正パッケージバッグ | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装包装贴纸 | Non-original packaging sticker | 非純正の梱包用シール | 质检项描述，需根据品类、场景等具体判断。 |
 | 非原装合格证 | Non-original certificate | 非純正の品質証明書 | 质检项描述，需根据品类、场景等具体判断。 |
