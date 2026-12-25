@@ -1,6 +1,6 @@
 ## POIZON Glossary (Cached)
 
-Last updated: 2026-12-24 08:39
+Last updated: 2026-12-25 08:52
 
 Sources: POIZON - User Facing (Legacy)'s Glossary (4437 terms), POIZON - Internal Facing's Glossary (295 terms), POIZON 商品词库 (31 terms)
 
@@ -1492,7 +1492,7 @@ Total unique terms: 4456
 | 境外银行账号信息 | Foreign Bank Account Information | 海外銀行口座情報 | 用于描述商家在境外开设的银行账户相关信息，供卖家和内部人员在资金管理场景下使用。 |
 | 增值服务 | Value-added service | オプションサービス | 指在基础服务之外，为提升用户体验、仓内为了满足特定需求或增加产品附加值而提供的额外服务。 |
 | 增值税 | VAT | 付加価値税（VAT） |  |
-| 增值税代扣代缴 | Withholding VAT |  | 商家账单项。俄罗斯地区的增值税，由第三方（通常是平台）在交易发生时从款项中扣除并代为缴纳。 |
+| 增值税代扣代缴 | Withholding VAT | 付加価値税（源泉徴収と納付） | 商家账单项。俄罗斯地区的增值税，由第三方（通常是平台）在交易发生时从款项中扣除并代为缴纳。 |
 | 增长激励费 | Performance incentive fee | 事業成長支援サービス料 | 欧洲托管业务中,平台与商家签署了「业务增长激励协议」:当平台在约定的计算周期内,帮助商家达成约定的业务增长指标(如GMV借长、匹配率/上架率/履约率提升等)时,平台有权就该计算周期,从原本应支付给商家的结算款项中,直接扣减一笔"增长激励费",作为平台运营支持产生的服务费： |
 | 备案 | Declaration | 申請 | 即保税商品备案 |
 | 备案不通过 | Declaration Rejected | 申請不通過 | 保税备案管理->平台代备案的单据状态 |
@@ -1775,7 +1775,7 @@ Total unique terms: 4456
 | 履约 | Fulfillment | 取引履行 | 卖家在平台售出&买家也在平台买到产品，且没有造成任何客诉，称之为履约 |
 | 履约GMV | GMV_Fulfilled | 取引履行GMV | 履约完成订单的国际GMV |
 | 履约GMV_国际 | Fulfilled GMV_POIZON Global | 取引履行GMV（POIZON Global） | 周期时间内有支付订单的并已履约国际gmv |
-| 履约保障服务费 | Fulfillment Network Fee | 取引サポート手数料 | 平台为确保交易顺利完成所承担的责任与成本 |
+| 履约保障费 | Fulfillment Network Fee | 取引サポート手数料 | 平台为确保交易顺利完成所承担的责任与成本 |
 | 履约分析 | Fulfillment Analytics | 取引履行データ分析 | PC菜单更新 |
 | 履约动销spu数 | SPU Qty Fulfilled | 取引履行完了SPU数 | 统计期内已支付的订单并已履约spu数 |
 | 履约动销卖家数 | Seller Qty_with Fulfilled Sales | 取引履行完了出品者数 | 履约完成订单的卖家数 |
@@ -2203,6 +2203,7 @@ Total unique terms: 4456
 | 拥抱好用户 | Elevate Your Audience | お客さまを大切にして | 招商网站标语 |
 | 拥有 | Possession | 保有 | 竞对参考 |
 | 拦截件 | On-hold item | 保留品 |  |
+| 拷贝纸 | Tissue paper | 薄葉紙 | 很薄、有点半透明、通常用于礼品包装、填充盒子、制作手工装饰的纸张。 |
 | 持久度 | Longevity | 持続力 | 仅限用于商品用户评论Reviews发布时会展示可供勾选的标签，按商品类目会有不同对应展示。请参考：[‌‍‍‬‌‌‍‍‍﻿⁠‬⁠﻿‍‍‍⁠‌‍‌‬⁠‍PRD-311667_Reviews发布链路优化_标签配置_翻译需求 - 飞书云文档](https://poizon.feishu.cn/wiki/KxQRw5NJQirT1BkHSXhcaqCZnWg?sheet=FGovl4) |
 | 挂件 | Charms | チャーム | 装饰挂件 |
 | 挂板-奢配 | Display board - luxury accessories | ディスプレイボード（ラグジュアリーアクセサリー） | 质检项描述，需根据品类、场景等具体判断。 |
@@ -3833,7 +3834,6 @@ Total unique terms: 4456
 | 输入 | Input | 入力 | 指将数据、信息或指令通过输入设备录入到系统或程序中的操作过程。 |
 | 边角补色 | Corner recoloring | コーナーの補色 | 质检项描述，需根据品类、场景等具体判断。 |
 | 过仓模式 | Shipping Warehouse | 発送元倉庫 | 指发货仓。  口径：个卖 企卖 是看仓库，  SAAS是看货源地 |
-| 过旧 | Old | 古すぎ | 质检项描述，需根据品类、场景等具体判断。 |
 | 过旧（新旧不一） | Too old (inconsistent condition) | 非常に古い（状態不一致） | 质检项描述，需根据品类、场景等具体判断。 |
 | 过期 | Expired | 期限切れ | 质检项描述，需根据品类、场景等具体判断。 |
 | 过期未领取 | ‌Expired | 期限切れ | XBB用户抽奖页活动UI |
@@ -4313,7 +4313,7 @@ Total unique terms: 4456
 | 鞋盒套 | Shoe box sleeve | シューズボックスカバー | 鞋盒外层套盒 |
 | 鞋盒标签瑕疵 | Shoe box label defective | シューズボックスのラベル不良 | 质检项描述，需根据品类、场景等具体判断。 |
 | 鞋盒标签缺失 | Missing shoe box label | シューズボックスラベル欠落 | 质检项描述，需根据品类、场景等具体判断。 |
-| 鞋盒涂鸦/污渍 | Shoebox marks/stain | シューズボックスの落書き/汚れ | 质检项描述，需根据品类、场景等具体判断。 |
+| 鞋盒涂鸦/污渍 | Shoebox scribble/stain | シューズボックスの落書き/汚れ | 质检项描述，需根据品类、场景等具体判断。 |
 | 鞋盒破损 | Damaged shoe box | シューズボックス破損 | 质检项描述，需根据品类、场景等具体判断。 |
 | 鞋盒破洞 | Shoe box holes | シューズボックス破損 | 质检项描述，需根据品类、场景等具体判断。 |
 | 鞋盒破皮 | Shoe box torn | シューズボックス破れ | 质检项描述，需根据品类、场景等具体判断。 |
